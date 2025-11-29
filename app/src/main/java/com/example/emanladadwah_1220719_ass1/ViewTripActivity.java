@@ -88,7 +88,7 @@ public class ViewTripActivity extends AppCompatActivity {
         if (trip.getImageResId() != 0) {
             imgTrip.setImageResource(trip.getImageResId());
         } else {
-            imgTrip.setImageResource(R.drawable.android1); // صورة افتراضية
+            imgTrip.setImageResource(R.drawable.android1); 
         }
 
         txtName.setText(trip.getName());
