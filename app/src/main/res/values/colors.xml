@@ -1,0 +1,11 @@
+<resources>
+    <color name="pink_bg">#FFF0F7</color>
+    <color name="pink_200">#FFB6D1</color>
+    <color name="purple_500">#7C4DFF</color>
+    <color name="purple_700">#5E35B1</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="black">#000000</color>
+
+
+</resources>
